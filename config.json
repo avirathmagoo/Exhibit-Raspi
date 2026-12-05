@@ -13,7 +13,7 @@
     "AABBCC09": "9.mp4",
     "AABBCC10": "10.mp4"
   },
-  "poll_interval": 0.05,
+  "poll_interval": 0.5,
   "rescan_timeout": 1.0,
   "mpv_extra_args": [
     "--vo=dmabuf-wayland",

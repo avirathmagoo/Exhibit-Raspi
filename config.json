@@ -15,5 +15,9 @@
   },
   "poll_interval": 0.05,
   "rescan_timeout": 1.0,
-  "mpv_extra_args": ["--hwdec=v4l2m2m-copy"]
+  "mpv_extra_args": [
+    "--vo=dmabuf-wayland",
+    "--hwdec=v4l2m2m",
+    "--audio-device=pipewire/alsa_output.platform-fef05700.hdmi.hdmi-stereo"
+  ]
 }

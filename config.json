@@ -11,7 +11,11 @@
     "AABBCC07": "7.mp4",
     "AABBCC08": "8.mp4",
     "AABBCC09": "9.mp4",
-    "AABBCC10": "10.mp4"
+    "AABBCC10": "10.mp4",
+    "AABBCC11": "11.mp4",
+    "AABBCC12": "12.mp4",
+    "AABBCC13": "13.mp4",
+    "AABBCC14": "14.mp4"
   },
   "poll_interval": 0.2,
   "rescan_timeout": 1.0,

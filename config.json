@@ -1,0 +1,19 @@
+{
+  "video_dir": "videos",
+  "loop_video": "loop.mp4",
+  "cards": {
+    "AABBCC01": "video1.mp4",
+    "AABBCC02": "video2.mp4",
+    "AABBCC03": "video3.mp4",
+    "AABBCC04": "video4.mp4",
+    "AABBCC05": "video5.mp4",
+    "AABBCC06": "video6.mp4",
+    "AABBCC07": "video7.mp4",
+    "AABBCC08": "video8.mp4",
+    "AABBCC09": "video9.mp4",
+    "AABBCC10": "video10.mp4"
+  },
+  "poll_interval": 0.05,
+  "rescan_timeout": 1.0,
+  "mpv_extra_args": ["--hwdec=v4l2m2m-copy"]
+}

@@ -1,0 +1,16 @@
+[Unit]
+Description=RFID video player
+After=multi-user.target sound.target
+
+[Service]
+# Change "pi" and the paths if your username / folder differ.
+User=pi
+SupplementaryGroups=video render audio spi gpio input
+WorkingDirectory=/home/pi/rfid-player
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/pi/rfid-player/venv/bin/python /home/pi/rfid-player/player.py
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
